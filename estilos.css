@@ -1,0 +1,75 @@
+@font-face{font-family:Bangers;src:url(fuentes/bangers.woff2);font-display:swap}
+@font-face{font-family:Nunito;src:url(fuentes/nunito-400.woff2);font-display:swap}
+@font-face{font-family:Nunito;font-weight:800;src:url(fuentes/nunito-800.woff2);font-display:swap}
+/* Colores sacados del logo: cámbialos aquí y cambian en toda la web */
+:root{--azul:#16305c;--rojo:#c4161c;--amarillo:#ffc928;--tinta:#1b1b1f;--fondo:#fff;--linea:#dcdce0;--cab:76px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--cab) + 72px)}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:17px/1.5 Nunito,system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+h1,h2{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,7vw,72px)}h2{font-size:clamp(32px,4.5vw,44px)}
+h3{font-size:19px;font-weight:800;line-height:1.25;margin:0}
+p{margin:0}
+a:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+.ancho{max-width:1200px;margin:auto;padding:40px 16px 64px}
+.boton{display:inline-block;background:var(--amarillo);color:var(--tinta);font-weight:800;text-decoration:none;padding:12px 22px;border-radius:8px}
+.boton:hover{background:#ffd95e}
+.boton.claro{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.cabecera{position:sticky;top:0;z-index:10;height:var(--cab);display:flex;align-items:center;gap:24px;padding:0 max(16px,calc((100% - 1168px)/2));background:#e3b17c url(img/madera.webp) center/cover}
+.cabecera nav{display:flex;gap:4px;margin-left:auto}
+.cabecera nav a{color:var(--tinta);font-weight:800;text-decoration:none;padding:10px 12px;border-radius:8px}
+.cabecera nav a:hover,.cabecera nav a[aria-current]{background:var(--tinta);color:#fff}
+.portada{display:grid;grid-template-columns:1fr 1fr;background:var(--azul);color:#fff}
+.portada>div{padding:56px 40px 56px max(16px,calc((100vw - 1168px)/2));align-self:center;display:grid;gap:20px}
+.portada>div>p:first-of-type{font-size:20px;max-width:32em}
+.portada>img{width:100%;height:100%;max-height:600px;object-fit:cover}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+/* Franja de lunares, como el pañuelo del logo */
+.datos{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px;padding:18px 16px;background:var(--rojo) radial-gradient(#fff 3px,transparent 3.5px) 0 0/26px 26px}
+.datos span{background:#fff;font-weight:800;padding:6px 14px;border-radius:6px}
+.platos{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;margin:20px 0 48px}
+.plato{max-width:480px;display:flex;flex-direction:column;border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:#fff}
+.plato img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.plato>div{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.precio{flex:none;color:var(--rojo);font-size:20px;font-weight:800;white-space:nowrap}
+.plato .precio{margin-top:auto}
+.lista{list-style:none;padding:0;margin:16px 0 48px;columns:2 380px;column-gap:48px}
+.lista li{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--linea);break-inside:avoid}
+.estrella{margin:20px 0 24px;padding:14px;border-radius:14px;background:var(--rojo) radial-gradient(#fff 3px,transparent 3.5px) 0 0/26px 26px;display:grid;grid-template-columns:1fr auto}
+.estrella>div{background:var(--amarillo);padding:24px 28px;border-radius:8px 0 0 8px;display:grid;gap:10px;justify-items:start}
+.estrella span{background:var(--tinta);color:#fff;font-weight:800;padding:4px 12px;border-radius:6px}
+.estrella h3{font:400 clamp(44px,7vw,68px)/1 Bangers,Impact,sans-serif;letter-spacing:.02em}
+.estrella p{max-width:38em}
+.estrella .precio{background:var(--tinta);color:var(--amarillo);font:400 clamp(40px,5vw,60px)/1 Bangers,Impact,sans-serif;padding:24px 32px;display:grid;place-items:center;border-radius:0 8px 8px 0}
+.nota{margin-top:8px;font-size:18px;font-weight:800;color:var(--azul)}
+.platos+.lista{margin-top:-24px}
+.categorias{position:sticky;top:var(--cab);z-index:9;display:flex;gap:4px;overflow-x:auto;background:var(--azul);padding:8px max(16px,calc((100% - 1168px)/2));scrollbar-width:none}
+.categorias a{flex:none;color:#fff;font-weight:800;text-decoration:none;padding:10px 14px;border-radius:8px}
+.categorias a[aria-current]{background:var(--amarillo);color:var(--tinta)}
+.ancho>h1{margin-bottom:32px}
+.cierre{background:var(--amarillo);display:flex;justify-content:center;align-items:center;gap:clamp(16px,4vw,40px);padding:24px 16px 0}
+.cierre>img{width:min(38vw,240px);flex:none;align-self:end}
+.cierre>div{display:grid;gap:12px;justify-items:start;padding-bottom:24px;max-width:420px}
+.cierre .boton{background:var(--tinta);color:#fff}
+footer{background:#141417;color:#fff;padding:48px 16px 24px}
+.pie{max-width:1168px;margin:0 auto 32px;display:grid;grid-template-columns:1fr 1fr 2fr;gap:40px}
+.pie section{display:grid;gap:14px;justify-items:start;align-content:start}
+.redes{display:flex;gap:20px}.redes a{color:#fff;font-weight:800;padding:8px 0}
+.alergenos ul{list-style:none;margin:0;padding:0;width:100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.alergenos li{display:flex;align-items:center;gap:10px;font-size:15px}
+.mini{font-size:14px;color:#c9c9cf}footer>.mini{max-width:1168px;margin:auto}
+.barra{display:none}
+@media(max-width:760px){
+  .cabecera{gap:8px}.cabecera nav a{padding:10px 9px}
+  .portada{grid-template-columns:1fr}.portada>img{order:-1;height:auto;aspect-ratio:5/4}.portada>div{padding:28px 16px 32px}
+  .carta .plato,.platos .plato{flex-direction:row}.platos{gap:12px}.platos .plato img{width:38%;aspect-ratio:auto;min-height:130px}
+  .platos .plato>div{padding:12px 14px}.platos p,.lista p{font-size:15.5px}
+  .estrella{grid-template-columns:1fr;padding:12px}.estrella>div{padding:18px 16px;border-radius:8px 8px 0 0}.estrella .precio{padding:12px;border-radius:0 0 8px 8px}
+  .pie{grid-template-columns:1fr}
+  footer{padding-bottom:88px}
+  .barra{position:fixed;inset:auto 0 0;z-index:11;display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px 12px calc(8px + env(safe-area-inset-bottom));background:#141417}
+  .barra a{text-align:center;font-weight:800;text-decoration:none;padding:12px;border-radius:8px;background:var(--amarillo);color:var(--tinta)}
+  .barra a+a{background:#fff}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,1088 +1,287 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Come y calla</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="carta.css">
-    <link rel="stylesheet" href="responsive.css">
-    <link rel="icon" href="imagenes/loli.png" type="image/x-icon">
-    <script src="main.js" defer=""></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta y precios | Come y Calla, Pulpí</title>
+  <meta name="description" content="Carta completa con precios de Come y Calla en Pulpí: tostadas, bocadillos, hamburguesas, pizzas, platos combinados, batidos y helados.">
+  <meta property="og:title" content="Carta y precios | Come y Calla, Pulpí">
+  <meta property="og:description" content="Carta completa con precios de Come y Calla en Pulpí: tostadas, bocadillos, hamburguesas, pizzas, platos combinados, batidos y helados.">
+  <meta property="og:locale" content="es_ES">
+  <meta name="theme-color" content="#16305c">
+  <link rel="icon" href="img/icono.png" type="image/png">
+  <link rel="stylesheet" href="estilos.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "Come y Calla", "telephone": "+34604419117", "address": {"@type": "PostalAddress", "streetAddress": "Av. los Antones, 58", "postalCode": "04640", "addressLocality": "Pulpí", "addressRegion": "Almería", "addressCountry": "ES"}, "geo": {"@type": "GeoCoordinates", "latitude": 37.403125, "longitude": -1.7512785}, "openingHours": "Mo-Su 08:30-00:00", "priceRange": "€", "servesCuisine": ["Hamburguesas", "Pizza", "Bocadillos"], "sameAs": ["https://www.instagram.com/comeycallapulpi/", "https://www.tiktok.com/@come.y.calla661"]}</script>
+  <script src="main.js" defer></script>
 </head>
 <body>
-<header>
-    <div id="logo-container">
-        <a href="index.html" aria-label="Come y calla, inicio"><img id="logo" src="imagenes/logo.png" alt="Come y calla"></a>
-    </div>
-
-    <div id="navegador">
-        <a id="inicio" href="index.html" class="botones">Inicio</a>
-        <a href="carta.html" class="botones carta-link">Carta</a>
-    </div>
+<header class="cabecera">
+  <a href="index.html" aria-label="Come y Calla, inicio"><img src="img/logo.webp" alt="" width="64" height="64"></a>
+  <nav aria-label="Principal">
+    <a href="index.html">Inicio</a>
+    <a href="carta.html" aria-current="page">Carta</a>
+  </nav>
 </header>
-<div id="orden">
-    <div id="seleccion">
-        <a id="menu-tostadas" href="#tostadas">TOSTADAS</a>
-        <a id="menu-montaditos" href="#montaditos">MONTADITOS</a>
-        <a id="menu-batidos" href="#batidos">BATIDOS</a>
-        <a id="menu-dulces" href="#dulces">DULCES</a>
-        <a id="menu-bocadillos" href="#bocadillos">BOCADILLOS</a>
-        <a id="menu-camperos" href="#camperos">CAMPEROS</a>
-        <a id="menu-entrantes" href="#entrantes">ENTRANTES</a>
-        <a id="menu-pizza" href="#pizza">PIZZAS</a>
-        <a id="menu-combinados" href="#combinados">PLATOS COMBINADOS</a>
-        <a id="menu-hamburguesasEspeciales" href="#hamburguesasEspeciales">HAMBURGUESAS ESPECIALES</a>
-        <a id="menu-hamburguesas" href="#hamburguesas">HAMBURGUESAS</a>
-        <a id="menu-helados" href="#helados">HELADOS/GRANIZADOS</a>
-    </div>
-    <div id="comidas">
-        <h1>TOSTADAS</h1>
-        <div id="tostadas">
-            <div id="aceite" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Aceite</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 1,50€
-                    </p>
-                </div>
-            </div>
-            <div id="atunTomateQueso" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Tomate y atún</h5>
-
-                    <p class="card-text">Por 0,20€ más le ponemos queso.
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,20€
-                    </p>
-                </div>
-            </div>
-            <div id="mixta" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Tomate, aceite y sal</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 1,70€
-                    </p>
-                </div>
-            </div>
-            <div id="jamonQueso" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Tomate, Jamon Serrano y Queso</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,20€
-                    </p>
-                </div>
-            </div>
-            <div id="mantequilla" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Mantequilla</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 1,50€
-                    </p>
-                </div>
-            </div>
-            <div id="mermelada" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Mermelada</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 1,70€
-                    </p>
-                </div>
-            </div>
-            <div id="tomate" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Tomate</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 1,70€
-                    </p>
-                </div>
-            </div>
-            <div id="tortillaFrancesa" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Tortilla Francesa</h5>
-
-                    <p class="card-text"> Por 0,20€ más le ponemos queso.
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,50€
-                    </p>
-                </div>
-            </div>
-            <div id="jamonYorkQueso" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Jamon York y Queso</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,20€
-                    </p>
-                </div>
-            </div>
-            <div id="sobrasada" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Sobrasada</h5>
-
-                    <p class="card-text"> Por 0,20€ más le ponemos queso.
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 1.70€
-                    </p>
-                </div>
-            </div>
-            <div id="pate" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Paté</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 1,70€
-                    </p>
-                </div>
-            </div>
-
+<main>
+  <nav class="categorias" aria-label="Categorías de la carta">
+    <a href="#tostadas">Tostadas</a>
+    <a href="#montaditos">Montaditos</a>
+    <a href="#bocadillos">Bocadillos</a>
+    <a href="#camperos">Camperos</a>
+    <a href="#entrantes">Entrantes</a>
+    <a href="#pizza">Pizzas</a>
+    <a href="#combinados">Platos combinados</a>
+    <a href="#hamburguesasEspeciales">Hamburguesas especiales</a>
+    <a href="#hamburguesas">Hamburguesas y hot dogs</a>
+    <a href="#batidos">Batidos</a>
+    <a href="#dulces">Dulces</a>
+    <a href="#helados">Helados y granizados</a>
+  </nav>
+  <div class="ancho">
+    <h1>Nuestra carta</h1>
+    <section id="tostadas">
+      <h2>Tostadas</h2>
+      <ul class="lista">
+        <li><div><h3>Aceite</h3></div><b class="precio">1,50 €</b></li>
+        <li><div><h3>Tomate y atún</h3><p>Por 0,20€ más le ponemos queso.</p></div><b class="precio">2,20 €</b></li>
+        <li><div><h3>Tomate, aceite y sal</h3></div><b class="precio">1,70 €</b></li>
+        <li><div><h3>Tomate, Jamón Serrano y Queso</h3></div><b class="precio">2,20 €</b></li>
+        <li><div><h3>Mantequilla</h3></div><b class="precio">1,50 €</b></li>
+        <li><div><h3>Mermelada</h3></div><b class="precio">1,70 €</b></li>
+        <li><div><h3>Tomate</h3></div><b class="precio">1,70 €</b></li>
+        <li><div><h3>Tortilla Francesa</h3><p>Por 0,20€ más le ponemos queso.</p></div><b class="precio">2,50 €</b></li>
+        <li><div><h3>Jamón York y Queso</h3></div><b class="precio">2,20 €</b></li>
+        <li><div><h3>Sobrasada</h3><p>Por 0,20€ más le ponemos queso.</p></div><b class="precio">1,70 €</b></li>
+        <li><div><h3>Paté</h3></div><b class="precio">1,70 €</b></li>
+      </ul>
+    </section>
+    <section id="montaditos">
+      <h2>Montaditos</h2>
+      <ul class="lista">
+        <li><div><h3>Chorizo</h3></div><b class="precio">2,50 €</b></li>
+        <li><div><h3>Morcilla</h3></div><b class="precio">2,50 €</b></li>
+        <li><div><h3>Salchicha</h3></div><b class="precio">2,50 €</b></li>
+        <li><div><h3>Lomo</h3><p>Por 0,20€ más le ponemos queso.</p></div><b class="precio">2,50 €</b></li>
+        <li><div><h3>Pechuga de pollo</h3><p>Por 0,20€ más le ponemos queso.</p></div><b class="precio">2,50 €</b></li>
+      </ul>
+    </section>
+    <section id="bocadillos">
+      <h2>Bocadillos</h2>
+      <ul class="lista">
+        <li><div><h3>Come y Calla</h3><p>2 lonchas de lomo, tomate, queso y patatas.</p></div><b class="precio">5,50 €</b></li>
+        <li><div><h3>El preso</h3><p>2 lonchas de lomo, tomate, bacón, pimiento y patatas.</p></div><b class="precio">6,50 €</b></li>
+        <li><div><h3>La Tóxica</h3><p>2 lonchas de lomo, tomate, huevo, bacón, cebolla y patatas.</p></div><b class="precio">6,50 €</b></li>
+        <li><div><h3>El Serranito</h3><p>2 lonchas de lomo, tomate, queso, jamón serrano, pimiento y patatas.</p></div><b class="precio">6,50 €</b></li>
+        <li><div><h3>El Serranito de pollo</h3><p>2 lonchas de pechuga de pollo, tomate, queso, jamón serrano, pimiento y patatas.</p></div><b class="precio">7,00 €</b></li>
+        <li><div><h3>El puntazo</h3><p>2 lonchas de pechuga de pollo, tomate, queso, lechuga y patatas.</p></div><b class="precio">6,50 €</b></li>
+        <li><div><h3>El King Kong</h3><p>2 lonchas de pechuga de pollo, tomate, queso, lechuga, bacón y patatas.</p></div><b class="precio">7,00 €</b></li>
+        <li><div><h3>El vegetal</h3><p>Atún, tomate, lechuga, mayonesa y patatas.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>La guerrera</h3><p>Pechuga de pollo empanada, queso, lechuga, bacón y patatas.</p></div><b class="precio">7,00 €</b></li>
+        <li><div><h3>El calamardo</h3><p>Calamares fritos, alioli y patatas.</p></div><b class="precio">7,00 €</b></li>
+      </ul>
+    </section>
+    <section id="camperos">
+      <h2>Camperos</h2>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/malagueno.webp" alt="Campero malagueño" width="640" height="558" loading="lazy">
+          <div><h3>Campero malagueño</h3><p>Pollo/lomo, tomate, lechuga, queso, jamón york, salsa de la casa y patatas.</p><b class="precio">5,50 €</b></div>
+        </article>
+      </div>
+      <ul class="lista">
+        <li><div><h3>Campero Andaluz</h3><p>Pollo/lomo, tomate, pimiento, queso, jamón serrano, salsa de la casa y patatas.</p></div><b class="precio">5,50 €</b></li>
+      </ul>
+    </section>
+    <section id="entrantes">
+      <h2>Entrantes</h2>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/kentucky.webp" alt="Combo de Alitas Kentucky" width="640" height="853" loading="lazy">
+          <div><h3>Combo de Alitas Kentucky</h3><p>Este plato viene acompañado de patatas.</p><b class="precio">8,50 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/tradicionales.webp" alt="Combo de Alitas Tradicionales" width="640" height="853" loading="lazy">
+          <div><h3>Combo de Alitas Tradicionales</h3><p>Este plato viene acompañado de patatas.</p><b class="precio">8,50 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/nachos.webp" alt="Nachos XXL" width="640" height="678" loading="lazy">
+          <div><h3>Nachos XXL</h3><p>Prueba nuestros deliciosos nachos con frijoles, bacón, chili, queso, guacamole, salsa de la casa y salsa cheddar.</p><b class="precio">12,00 €</b></div>
+        </article>
+      </div>
+      <ul class="lista">
+        <li><div><h3>Patatas bravas</h3></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Patatas Cheese Bacón</h3></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Salchipapa</h3></div><b class="precio">4,50 €</b></li>
+        <li><div><h3>Salchibacón</h3></div><b class="precio">5,90 €</b></li>
+      </ul>
+    </section>
+    <section id="pizza">
+      <h2>Pizzas</h2>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/kebab.webp" alt="Pizza Kebab" width="640" height="853" loading="lazy">
+          <div><h3>Pizza Kebab</h3><p>Masa madre, carne de kebab, queso, aceitunas y salsa de la casa.</p><b class="precio">9,00 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/atun.webp" alt="Pizza Atún" width="640" height="853" loading="lazy">
+          <div><h3>Pizza Atún</h3><p>Masa madre, atún, bacón, queso y aceitunas.</p><b class="precio">9,00 €</b></div>
+        </article>
+      </div>
+    </section>
+    <section id="combinados">
+      <h2>Platos combinados</h2>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/lomo.webp" alt="Combinado de lomo" width="640" height="853" loading="lazy">
+          <div><h3>Combinado de lomo</h3><p>2 filetes de lomo, patatas, arroz y ensalada.</p><b class="precio">9,50 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/empanado.webp" alt="Combinado de pollo/pollo empanado" width="640" height="853" loading="lazy">
+          <div><h3>Combinado de pollo/pollo empanado</h3><p>2 filetes de pollo, patatas, arroz y ensalada.</p><b class="precio">9,50 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/milanesa.webp" alt="Combinado de milanesa" width="640" height="853" loading="lazy">
+          <div><h3>Combinado de milanesa</h3><p>1 buen filete de milanesa, patatas y arroz.</p><b class="precio">9,50 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/combinadocalamares.webp" alt="Combinado de calamares" width="640" height="707" loading="lazy">
+          <div><h3>Combinado de calamares</h3><p>1 buena ración de calamares, patatas, arroz y ensalada.</p><b class="precio">9,50 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/costillarbbq.webp" alt="Combinado de costillar de BBQ" width="640" height="480" loading="lazy">
+          <div><h3>Combinado de costillar de BBQ</h3><p>Costillar de BBQ, patatas, arroz y ensalada.</p><b class="precio">18,00 €</b></div>
+        </article>
+      </div>
+      <ul class="lista">
+        <li><div><h3>Combinado de Sepia rebozada</h3><p>Sepia rebozada, patatas, arroz y ensalada.</p></div><b class="precio">10,50 €</b></li>
+      </ul>
+    </section>
+    <section id="hamburguesasEspeciales">
+      <h2>Hamburguesas especiales</h2>
+      <article class="estrella">
+        <div>
+          <span>La hamburguesa más buscada de Gotham</span>
+          <h3>Joker Burger</h3>
+          <p>Disco de ternera Angus de 180 g, doble queso cheddar, doble bacón crujiente, huevo, cebolla crujiente, salsa BBQ, salsa cheddar y patatas fritas.</p>
+          <p><strong>¡Hazla doble! Otro disco de 180 g por 6 € más.</strong></p>
         </div>
-        <h1>MONTADITOS</h1>
-        <div id="montaditos">
-            <div id="m-morcilla" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Montadito de Chorizo</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,50€
-                    </p>
-                </div>
-            </div>
-            <div id="m-chorizo" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Montadito de Morcilla</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,50€
-                    </p>
-                </div>
-            </div>
-            <div id="m-salchicha" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Montadito de Salchicha</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,50€
-                    </p>
-                </div>
-            </div>
-            <div id="m-lomo" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Montadito de Lomo</h5>
-
-                    <p class="card-text">Por 0,20€ más le ponemos queso.
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,50€
-                    </p>
-                </div>
-            </div>
-            <div id="m-pechuga" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Montadito de pechuga de pollo</h5>
-
-                    <p class="card-text">Por 0,20€ más le ponemos queso.
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Por 2,50€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>BATIDOS</h1>
-        <div id="batidos">
-            <div id="b-oreo" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/oreo.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Oreo</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-fresa" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/fresa.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Fresa</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 4,00€
-                    </p>
-                </div>
-            </div>
-            <div id="b-caribean" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/caribean.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Pasión del Caribe</h5>
-
-                    <p class="card-text"> Este batido contiene: Mango, papaya y piña.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-berries" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/berries.jpeg" class="card-img-top" alt="berries">
-                    <h5 class="card-title">Batido de bayas</h5>
-
-                    <p class="card-text"> Este batido lleva: Mango, cereza, arándano y fresa
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-colada" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/colada.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Colada Jungle</h5>
-
-                    <p class="card-text"> Este batido lleva: Plátano, coco y piña.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-tropical" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/tropical.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido Tropical Heaven</h5>
-
-                    <p class="card-text"> Este batido lleva Melón, mango, kiwi y piña.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-vitality" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/vitality.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Vitality</h5>
-
-                    <p class="card-text">Este batido lleva Plátano y fresa.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-dragon" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/dragon.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido Dragon Fruit Mix</h5>
-
-                    <p class="card-text"> Este batido lleva: Mango, fresa y pitaya(fruta del dragon)
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-blue" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/blue.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Blue Lightning</h5>
-
-                    <p class="card-text">Este batido lleva Mango, plátano, piña, melocotón, coco y spirulina azul.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-delight" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/delight.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido Delightful</h5>
-
-                    <p class="card-text">Este batido lleva: Plátano, arándanos, mango y açai.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="b-piña" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/piña.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Piña</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 4,00€
-                    </p>
-                </div>
-            </div>
-            <div id="b-mango" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/mango.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de Mango</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 4,00€
-                    </p>
-                </div>
-            </div>
-            <div id="b-fbosque" class="card">
-                <div class="card-body">
-                    <img src="imagenes/batidos/fbosque.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Batido de frutas del bosque</h5>
-
-                    <p class="card-text">
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 4,00€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>DULCES</h1>
-        <div id="dulces">
-            <div id="gofres" class="card">
-                <div class="card-body">
-                    <img src="imagenes/dulces/gofres.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Gofre</h5>
-
-                    <p class="card-text">Le puedes añadir la salsa que más te guste de las de abajo
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 4,00€
-                    </p>
-                </div>
-            </div>
-            <div id="creepes" class="card">
-                <div class="card-body">
-                    <img src="imagenes/dulces/creeps.jpg" class="card-img-top" alt="creepe">
-                    <h5 class="card-title">Creepes</h5>
-
-                    <p class="card-text">Le puedes añadir la salsa que más te guste de las de abajo
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 4,50€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>BOCADILLOS</h1>
-        <div id="bocadillos">
-            <div id="comeycalla" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Come y calla</h5>
-
-                    <p class="card-text">Este bocadillo lleva 2 lonchas de lomo, tomate, queso y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,50€
-                    </p>
-                </div>
-            </div>
-            <div id="preso" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">El preso</h5>
-
-                    <p class="card-text">Este bocadillo lleva 2 lonchas de lomo, tomate, bacón, pimiento y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 6,50€
-                    </p>
-                </div>
-            </div>
-            <div id="toxica" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">La Tóxica</h5>
-
-                    <p class="card-text">Este bocadillo lleva 2 lonchas de lomo, tomate, huevo, bacón, cebolla y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 6,50€
-                    </p>
-                </div>
-            </div>
-            <div id="serranito" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">El Serranito</h5>
-
-                    <p class="card-text">Este bocadillo lleva 2 lonchas de lomo, tomate, queso, jamón serrano, pimiento y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 6,50€
-                    </p>
-                </div>
-            </div>
-            <div id="serranitop" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">El Serranito de pollo</h5>
-
-                    <p class="card-text">Este bocadillo lleva 2 lonchas de pechuga de pollo, tomate, queso, jamón serrano, pimiento y patatas
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 7,00€
-                    </p>
-                </div>
-            </div>
-            <div id="puntazo" class="card">
-            <div class="card-body">
-                <h5 class="card-title">El puntazo</h5>
-
-                <p class="card-text">Este bocadillo lleva 2 lonchas de pechuga de pollo, tomate, queso, lechuga y patatas.
-                </p>
-
-                <p class="btn btn-success">
-                    Por 6,50€
-                </p>
-            </div>
-        </div>
-            <div id="kingkong" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">El King Kong</h5>
-
-                    <p class="card-text">Este bocadillo lleva 2 lonchas de pechuga de pollo, tomate, queso, lechuga, bacón y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 7,00€
-                    </p>
-                </div>
-            </div>
-            <div id="vegetal" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">El vegetal</h5>
-
-                    <p class="card-text">Este bocadillo lleva atun, tomate, lechuga, mayonesa y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="guerrera" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">La guerrera</h5>
-
-                    <p class="card-text">Este bocadillo lleva pechuga de pollo empanada, queso, lechuga, bacón y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 7,00€
-                    </p>
-                </div>
-            </div>
-            <div id="calamardo" class="card" >
-                <div class="card-body">
-                    <h5 class="card-title">El calamardo</h5>
-
-                    <p class="card-text">Este bocadillo lleva calamares fritos, alioli y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 7,00€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>CAMPEROS</h1>
-        <div id="camperos">
-            <div id="malagueño" class="card">
-                <div class="card-body">
-                    <img src="imagenes/camperos/malagueño.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Campero malagueño</h5>
-
-                    <p class="card-text">Este bocadillo lleva pollo/lomo, tomate, lechuga, queso, jamon york, salsa de la casa y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,50€
-                    </p>
-                </div>
-            </div>
-            <div id="andaluz" class="card">
-                <div class="card-body">
-                    <img src="imagenes/camperos/andaluz.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Campero Andaluz</h5>
-
-                    <p class="card-text">Este bocadillo lleva pollo/lomo, tomate, pimiento, queso, jamón serrano, salsa de la casa y patatas.
-                    </p>
-
-                    <p class="btn btn-success">
-                        Por 5,50€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>ENTRANTES</h1>
-        <div id="entrantes">
-            <div id="combo-aliK" class="card">
-                <div class="card-body">
-                    <img src="imagenes/entrantes/kentucky.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Combo de Alitas Kentucky</h5>
-
-                    <p class="card-text">Este plato viene acompañado de patatas</p>
-
-                    <p class="btn btn-danger">
-                        Por 8,50€
-                    </p>
-                </div>
-            </div>
-            <div id="combo-aliT" class="card">
-                <div class="card-body">
-                    <img src="imagenes/entrantes/tradicionales.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Combo de Alitas Tradicionales</h5>
-
-                    <p class="card-text">Este plato viene acompañado de patatas</p>
-
-                    <p class="btn btn-danger">
-                        Por 8,50€
-                    </p>
-                </div>
-            </div>
-            <div id="combo-nachos" class="card">
-                <div class="card-body">
-                    <img src="imagenes/entrantes/nachos.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Nachos XXL</h5>
-
-                    <p class="card-text">Prueba nuestros deliciosos nachos con frijoles, bacón, chili, queso, guacamole, salsa de la casa, salsa cheddar</p>
-
-                    <p class="btn btn-danger">
-                        Por 12,00€
-                    </p>
-                </div>
-            </div>
-            <div id="bravas" class="card">
-                <div class="card-body">
-                    <img src="imagenes/entrantes/bravas.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Patatas bravas</h5>
-
-                    <p class="card-text"></p>
-
-                    <p class="btn btn-danger">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="patatas-cheese" class="card">
-                <div class="card-body">
-                    <img src="imagenes/entrantes/cheesebacon.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Patatas Cheese Bacón</h5>
-
-                    <p class="card-text"></p>
-
-                    <p class="btn btn-danger">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-            <div id="salchipapa" class="card">
-                <div class="card-body">
-                    <img src="imagenes/entrantes/salchipapa.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Salchipapa</h5>
-
-                    <p class="card-text"></p>
-
-                    <p class="btn btn-danger">
-                        Por 4,50€
-                    </p>
-                </div>
-            </div>
-            <div id="salchibacon" class="card">
-                <div class="card-body">
-                    <img src="imagenes/entrantes/salchibacon.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Salchibacón</h5>
-
-                    <p class="card-text"></p>
-
-                    <p class="btn btn-danger">
-                        Por 5,90€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>PIZZAS</h1>
-        <div id="pizza">
-            <div id="pizza-kebab" class="card">
-                <div class="card-body">
-                    <img src="imagenes/pizza/kebab.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Pizza Kebab</h5>
-
-                    <p class="card-text">Esta pizza lleva: Masa madre, carne de kebab, queso, aceitunas y salsa de la casa</p>
-
-                    <p class="btn btn-danger">
-                        Por 9,00€
-                    </p>
-                </div>
-            </div>
-            <div id="pizza-atun" class="card">
-                <div class="card-body">
-                    <img src="imagenes/pizza/atun.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Pizza Atun</h5>
-
-                    <p class="card-text">Esta pizza lleva: Masa madre, atún, bacón, queso y aceitunas</p>
-
-                    <p class="btn btn-danger">
-                        Por 9,00€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>COMBINADOS</h1>
-        <div id="combinados">
-            <div id="lomo-comb" class="card">
-                <div class="card-body">
-                    <img src="imagenes/combinados/lomo.jpeg" class="card-img-top" alt="lomo">
-                    <h5 class="card-title">Combinado de lomo</h5>
-
-                    <p class="card-text">Este plato viene con 2 filetes de lomo, patatas, arroz y ensalada
-                    </p>
-
-                    <p class="btn btn-danger">
-                        Por 9,50€
-                    </p>
-                </div>
-            </div>
-            <div id="pollo-comb" class="card">
-                <div class="card-body">
-                    <img src="imagenes/combinados/empanado.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Combinado de pollo/pollo empanado</h5>
-
-                    <p class="card-text">Este plato viene con 2 filetes de pollo, patatas, arroz y ensalada
-                    </p>
-
-                    <p class="btn btn-danger">
-                        Por 9,50€
-                    </p>
-                </div>
-            </div>
-            <div id="milanesa-comb" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Combinado de milanesa</h5>
-
-                    <p class="card-text">Este plato viene con 1 buen filete de milanesa, patatas y arroz
-                    </p>
-
-                    <p class="btn btn-danger">
-                        Por 9,50€
-                    </p>
-                </div>
-            </div>
-            <div id="calamares-comb" class="card">
-                <div class="card-body">
-                    <img src="imagenes/combinados/combinadocalamares.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Combinado de calamares</h5>
-
-                    <p class="card-text">Este plato viene con 1 buena ración de calamares, patatas, arroz y ensalada
-                    </p>
-
-                    <p class="btn btn-danger">
-                        Por 9,50€
-                    </p>
-                </div>
-            </div>
-            <div id="sepia-comb" class="card">
-                <div class="card-body">
-                    <h5 class="card-title">Combinado de Sepia rebozada</h5>
-
-                    <p class="card-text">Este plato viene con Sepia rebozada, patatas, arroz y ensalada
-                    </p>
-
-                    <p class="btn btn-danger">
-                        Por 10,50€
-                    </p>
-                </div>
-            </div>
-            <div id="costillasbbq-comb" class="card">
-                <div class="card-body">
-                    <img src="imagenes/combinados/costillarbbq.jpeg" class="card-img-top" alt="burger joker">
-                    <h5 class="card-title">Combinado de costillar de BBQ</h5>
-
-                    <p class="card-text">Este plato viene con un costillar de BBQ, patatas, arroz y ensalada
-                    </p>
-
-                    <p class="btn btn-danger">
-                        Por 18,00€
-                    </p>
-                </div>
-            </div>
-
-        </div>
-            <h1>HAMBURGUESAS ESPECIALES</h1>
-            <div id="hamburguesasEspeciales">
-                <div id="joker" class="card">
-                <img src="imagenes/burguers/burgerjoker.jpeg" class="card-img-top" alt="burger joker">
-
-                <div class="card-body">
-                    <h5 class="card-title">Joker Burguer</h5>
-
-                    <p class="card-text">
-                        La hamburguesa reina del Come y calla, deleita tu paladar con su Disco de ternera Angus de 180grs, doble queso cheddar, doble bacón crujiente, huevo, cebolla crujiente, salsa BBQ, salsa cheddar y patatas fritas
-                    </p>
-                    <p class="card-text">¡Hazla doble y métele otro disco de 180 grs por 6€ más!</p>
-                    <p class="btn btn-warning">
-                        Cómetela por 12€
-                    </p>
-
-                </div>
-            </div>
-                <div id="luthor" class="card">
-                <img src="imagenes/burguers/burgerojo.jpeg" class="card-img-top" alt="burger luthor">
-
-                <div class="card-body">
-                    <h5 class="card-title">Lex Luthor</h5>
-
-                    <p class="card-text">
-                        La kriptonita de superman llega al Come y calla con deliciosa carne de costilla BBQ desmenuzada, un disco de ternera imperial, queso cheddar, mozzarella, huevo, salsa picante, cebolla crujiente y patatas
-                    </p>
-
-                    <p class="btn btn-warning">
-                        Cómetela por 16€
-                    </p>
-                </div>
-            </div>
-                <div id="harley" class="card">
-                <img src="imagenes/burguers/harley.jpeg" class="card-img-top" alt="burger harley">
-                <div class="card-body">
-                    <h5 class="card-title">Harley Quinn</h5>
-
-                    <p class="card-text">
-                        Esta hamburguesa lleva Disco de ternera Angus 180 grs. doble queso cheddar, aros de cebolla, pimiento, salsa Gotham y patatas fritas.
-                    </p>
-
-                    <p class="btn btn-warning">
-                        Cómetela por 12€
-                    </p>
-                </div>
-            </div>
-                <div id="catwoman" class="card">
-                <img src="imagenes/burguers/catwoman.jpg" class="card-img-top" alt="burger catwoman">
-                <div class="card-body">
-                    <h5 class="card-title">Catwoman</h5>
-
-                    <p class="card-text">
-                        Esta hamburguesa lleva Disco de ternera Angus 180 grs. doble queso cheddar, aros de cebolla, pimiento, salsa Gotham y patatas fritas.
-                    </p>
-
-                    <p class="btn btn-warning">
-                        Cómetela por 12€
-                    </p>
-                </div>
-            </div>
-                <div id="doblecara" class="card">
-                <img src="imagenes/burguers/doblecara.png" class="card-img-top" alt="burger cara">
-                <div class="card-body">
-                    <h5 class="card-title">Doble Cara</h5>
-
-                    <p class="card-text">
-                        Esta hamburguesa lleva un Disco de pollo crispy, un Disco de ternera, doble queso cheddar, doble bacon crujiente, huevo, cebolla crujiente, lechuga, tomate, salsa BBQ, salsa cheddar y patatas fritas.
-                    </p>
-
-                    <p class="btn btn-warning">
-                        Cómetela por 12€
-                    </p>
-                </div>
-            </div>
-                <div id="duendeverde" class="card">
-                <img src="imagenes/burguers/duendeverde.jpeg" class="card-img-top" alt="burger duende">
-                <div class="card-body">
-                    <h5 class="card-title">Duende Verde Burger</h5>
-
-                    <p class="card-text">
-                        Esta hamburguesa lleva un Disco de ternera Angus 180 grs, doble queso cheddar, doble bacon crujiente, huevo, cebolla crujiente, salsa guacamole, salsa picante y patatas fritas.
-                    </p>
-
-                    <p class="btn btn-warning">
-                        Cómetela por 13€
-                    </p>
-                </div>
-            </div>
-                <div id="lottus" class="card">
-                    <img src="imagenes/burguers/burgerlotus.jpeg" class="card-img-top" alt="lottus">
-                    <div class="card-body">
-                        <h5 class="card-title">Lottus Burger</h5>
-
-                        <p class="card-text">
-                            Esta hamburguesa lleva Disco de ternera Angus 180 grs. doble queso cheddar, doble bacon crujiente, huevo, cebolla crujiente, salsa lottus, salsa BBQ, salsa cheddar y patatas fritas.
-                        </p>
-
-                        <p class="btn btn-warning">
-                            Cómetela por 15€
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-
-        <h1>HAMBURGUESAS</h1>
-        <div id="hamburguesas">
-            <div id="clasica" class="card">
-                <img src="imagenes/burguers/clasica.jpeg" class="card-img-top" alt="burger ojo">
-
-                <div class="card-body">
-                    <h5 class="card-title">Burguer Clásica</h5>
-
-                    <p class="card-text">
-                        Una burger donde puedes elegir entre un disco de cerdo/ternera, lechuga, tomate, cebolla, queso y patatas fritas
-                    </p>
-                    <p class="card-text">
-                        Por 1,50€ más puedes añadir otro disco de ternera/cerdo!
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 5,50€
-                    </p>
-                </div>
-            </div>
-            <div id="macaco" class="card">
-                <img src="imagenes/burguers/macaco.jpeg" class="card-img-top" alt="burger ojo">
-
-                <div class="card-body">
-                    <h5 class="card-title">Burguer Macaco</h5>
-
-                    <p class="card-text">
-                        Una burger donde puedes elegir entre un disco de cerdo/ternera, lechuga, tomate, cebolla, queso, huevo, bacon y patatas fritas
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 6,50€
-                    </p>
-                </div>
-            </div>
-            <div id="kiriki" class="card">
-                <img src="imagenes/burguers/kiriki.jpeg" class="card-img-top" alt="burger ojo">
-
-                <div class="card-body">
-                    <h5 class="card-title">Burguer Kiriki</h5>
-
-                    <p class="card-text">
-                        Una burger Krispy pollo, lechuga, tomate, salsa de la casa y patatas fritas
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 6,00€
-                    </p>
-                </div>
-            </div>
-            <div id="gallo" class="card">
-                <img src="imagenes/burguers/gallo.jpeg" class="card-img-top" alt="burger ojo">
-
-                <div class="card-body">
-                    <h5 class="card-title">Burguer Gallo</h5>
-
-                    <p class="card-text">
-                        Una burger Krispy pollo, lechuga, tomate, queso, bacon, y patatas fritas
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 6,50€
-                    </p>
-                </div>
-            </div>
-            <div id="quitap" class="card">
-                <img src="imagenes/burguers/quitapenas.jpeg" class="card-img-top" alt="burger ojo">
-
-                <div class="card-body">
-                    <h5 class="card-title">Hot Dog XXL Quitapenas</h5>
-
-                    <p class="card-text">
-                        Salchicha, guacamole, queso, salsa cheddar, salsa BBQ, Cebolla crujiente y bacón.
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 9€
-                    </p>
-                </div>
-            </div>
-            <div id="carap" class="card">
-                <img src="imagenes/burguers/acaraperro.jpeg" class="card-img-top" alt="burger ojo">
-
-                <div class="card-body">
-                    <h5 class="card-title">Hot Dog XXL A Cara Perro</h5>
-
-                    <p class="card-text">
-                        Salchicha, guacamole, queso, carne de Kebab de pollo, salsa tu lo flipas, salsa cheddar y cebolla crujiente.
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 9€
-                    </p>
-                </div>
-            </div>
-        </div>
-        <h1>HELADOS/GRANIZADOS</h1>
-        <div id="helados">
-            <div id="g-limon" class="card">
-                <img src="imagenes/helados/granizadol.jpeg" class="card-img-top" alt="h">
-
-                <div class="card-body">
-                    <h5 class="card-title">Granizado de Limon</h5>
-
-                    <p class="card-text"> ¡Por 1€ más te lo hacemos más grande!
-
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 2,00€
-                    </p>
-                </div>
-            </div>
-            <div id="g-fresa" class="card">
-                <img src="imagenes/helados/granizadof.jpeg" class="card-img-top" alt="h">
-
-                <div class="card-body">
-                    <h5 class="card-title">Granizado de fresa</h5>
-
-                    <p class="card-text">
-                        ¡Por 1€ más te lo hacemos más grande!
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 2,00€
-                    </p>
-                </div>
-            </div>
-            <div id="h" class="card">
-
-                <div class="card-body">
-                    <h5 class="card-title">Helados de bola</h5>
-
-                    <p class="card-text">El precio varía según el tamaño de la tarrina:
-                        <li>Mediana 3,80€</li>
-                        <li>Grande 4,50€</li>
-
-                    </p>
-
-                    <p class="btn btn-primary">
-                        Cómetela por 3,80€/4,50€
-                    </p>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</div>
-<footer>
-    <div id="izquierda-footer">
-        <p>¡Siguenos en nuestras redes sociales para estar al día con nuestras novedades!</p>
-        <img src="imagenes/logo.png" id="logofooter">
-        <div class="icons-footer">
-            <img src="imagenes/instagram.png" onclick="redireccionIns()">
-            <img src="imagenes/tiktok.png" onclick="redireccionTik()">
-            <img src="imagenes/facebook.png" onclick="redireccionFac()">
-        </div>
-    </div>
-    <div id="alergenos">
-        <h3>Alérgenos</h3>
-        <div id="lista">
-            <img src="imagenes/alergenos/altramuz.png">
-            <img src="imagenes/alergenos/cacahuetes.png">
-            <img src="imagenes/alergenos/crustaceos.png">
-            <img src="imagenes/alergenos/aipio.png">
-            <img src="imagenes/alergenos/frutos.png">
-            <img src="imagenes/alergenos/perscado.png">
-            <img src="imagenes/alergenos/sesamo.png">
-            <img src="imagenes/alergenos/gluten.png">
-            <img src="imagenes/alergenos/huevo.png">
-            <img src="imagenes/alergenos/lacteo.png">
-            <img src="imagenes/alergenos/moluscos.png">
-            <img src="imagenes/alergenos/mostaza.png">
-            <img src="imagenes/alergenos/soja.png">
-            <img src="imagenes/alergenos/sulfuros.png">
-        </div>
-        <h4>Atención</h4>
-        <p>SI USTED TIENE ALGÚN TIPO DE ALERGIA O INTOLERANCIA ALIMENTARIA CONSULTE AL PERSONAL DEL ESTABLECIMIENTO.</p>
-        <p id="realdecreto">Real Decreto 126/2015 de 27 de febrero.</p>
-
-    </div>
-    <div id="derecha-footer">
-        <p>¿Quieres pedir o contactar con nosotros?</p>
-        <img src="imagenes/phonefooter.png" style="width: 40px; height: 40px"> +34 604419117
-        <p>¡Estamos en!</p>
-        <img src="imagenes/ubi.png" style="width: 40px; height: 40px">Av. los Antones, 58, 04640 Pulpí, Almería
-        <p>¡Hacemos entregas a domicilio!</p>
-        <img src="imagenes/moto.png" style="width: 40px; height: 40px">  ¡Por solo 3€!
-    </div>
-
-    <p id="copyright">© 2026 Carles Ramon. Todos los derechos reservados.</p>
+        <b class="precio">12,00 €</b>
+      </article>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/burgerojo.webp" alt="Lex Luthor" width="640" height="552" loading="lazy">
+          <div><h3>Lex Luthor</h3><p>La kriptonita de Superman llega al Come y Calla con deliciosa carne de costilla BBQ desmenuzada, un disco de ternera imperial, queso cheddar, mozzarella, huevo, salsa picante, cebolla crujiente y patatas.</p><b class="precio">16,00 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/harley.webp" alt="Harley Quinn" width="640" height="853" loading="lazy">
+          <div><h3>Harley Quinn</h3><p>Disco de ternera Angus 180 g, doble queso cheddar, aros de cebolla, pimiento, salsa Gotham y patatas fritas.</p><b class="precio">12,00 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/duendeverde.webp" alt="Duende Verde Burger" width="640" height="480" loading="lazy">
+          <div><h3>Duende Verde Burger</h3><p>Disco de ternera Angus 180 g, doble queso cheddar, doble bacón crujiente, huevo, cebolla crujiente, salsa guacamole, salsa picante y patatas fritas.</p><b class="precio">13,00 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/burgerlotus.webp" alt="Lotus Burger" width="640" height="755" loading="lazy">
+          <div><h3>Lotus Burger</h3><p>Disco de ternera Angus 180 g, doble queso cheddar, doble bacón crujiente, huevo, cebolla crujiente, salsa lotus, salsa BBQ, salsa cheddar y patatas fritas.</p><b class="precio">15,00 €</b></div>
+        </article>
+      </div>
+      <ul class="lista">
+        <li><div><h3>Catwoman</h3><p>Burger de pollo relleno, doble queso cheddar, doble bacón crujiente, huevo, lechuga, tomate, salsa miel-mostaza y patatas fritas.</p></div><b class="precio">12,00 €</b></li>
+        <li><div><h3>Doble Cara</h3><p>Disco de pollo crispy, un disco de ternera, doble queso cheddar, doble bacón crujiente, huevo, cebolla crujiente, lechuga, tomate, salsa BBQ, salsa cheddar y patatas fritas.</p></div><b class="precio">12,00 €</b></li>
+      </ul>
+    </section>
+    <section id="hamburguesas">
+      <h2>Hamburguesas y hot dogs</h2>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/quitapenas.webp" alt="Hot Dog XXL Quitapenas" width="640" height="853" loading="lazy">
+          <div><h3>Hot Dog XXL Quitapenas</h3><p>Salchicha, guacamole, queso, salsa cheddar, salsa BBQ, cebolla crujiente y bacón.</p><b class="precio">9,00 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/acaraperro.webp" alt="Hot Dog XXL A Cara Perro" width="640" height="853" loading="lazy">
+          <div><h3>Hot Dog XXL A Cara Perro</h3><p>Salchicha, guacamole, queso, carne de Kebab de pollo, salsa tú lo flipas, salsa cheddar y cebolla crujiente.</p><b class="precio">9,00 €</b></div>
+        </article>
+      </div>
+      <ul class="lista">
+        <li><div><h3>Burger Clásica</h3><p>Una burger donde puedes elegir entre un disco de cerdo/ternera, lechuga, tomate, cebolla, queso y patatas fritas. Por 1,50€ más puedes añadir otro disco de ternera/cerdo!</p></div><b class="precio">5,50 €</b></li>
+        <li><div><h3>Burger Macaco</h3><p>Una burger donde puedes elegir entre un disco de cerdo/ternera, lechuga, tomate, cebolla, queso, huevo, bacón y patatas fritas.</p></div><b class="precio">6,50 €</b></li>
+        <li><div><h3>Burger Kiriki</h3><p>Una burger de pollo krispy, lechuga, tomate, salsa de la casa y patatas fritas.</p></div><b class="precio">6,00 €</b></li>
+        <li><div><h3>Burger Gallo</h3><p>Una burger de pollo krispy, lechuga, tomate, queso, bacón y patatas fritas.</p></div><b class="precio">6,50 €</b></li>
+      </ul>
+    </section>
+    <section id="batidos">
+      <h2>Batidos</h2>
+      <p class="nota">Elige cómo lo quieres: con leche o con agua.</p>
+      <ul class="lista">
+        <li><div><h3>Batido de Oreo</h3></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido de Fresa</h3></div><b class="precio">4,00 €</b></li>
+        <li><div><h3>Batido de Pasión del Caribe</h3><p>Mango, papaya y piña.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido de bayas</h3><p>Mango, cereza, arándano y fresa.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido de Colada Jungle</h3><p>Plátano, coco y piña.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido Tropical Heaven</h3><p>Melón, mango, kiwi y piña.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido de Vitality</h3><p>Plátano y fresa.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido Dragon Fruit Mix</h3><p>Mango, fresa y pitaya (fruta del dragón).</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido de Blue Lightning</h3><p>Mango, plátano, piña, melocotón, coco y spirulina azul.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido Delightful</h3><p>Plátano, arándanos, mango y açai.</p></div><b class="precio">5,90 €</b></li>
+        <li><div><h3>Batido de Piña</h3></div><b class="precio">4,00 €</b></li>
+        <li><div><h3>Batido de Mango</h3></div><b class="precio">4,00 €</b></li>
+        <li><div><h3>Batido de frutas del bosque</h3></div><b class="precio">4,00 €</b></li>
+      </ul>
+    </section>
+    <section id="dulces">
+      <h2>Dulces</h2>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/gofres.webp" alt="Gofre" width="640" height="853" loading="lazy">
+          <div><h3>Gofre</h3><p>Le puedes añadir la salsa que más te guste.</p><b class="precio">4,00 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/creeps.webp" alt="Crepes" width="640" height="800" loading="lazy">
+          <div><h3>Crepes</h3><p>Le puedes añadir la salsa que más te guste.</p><b class="precio">4,50 €</b></div>
+        </article>
+      </div>
+    </section>
+    <section id="helados">
+      <h2>Helados y granizados</h2>
+      <div class="platos">
+        <article class="plato">
+          <img src="img/granizadol.webp" alt="Granizado de Limón" width="640" height="853" loading="lazy">
+          <div><h3>Granizado de Limón</h3><p>¡Por 1€ más te lo hacemos más grande!</p><b class="precio">2,00 €</b></div>
+        </article>
+        <article class="plato">
+          <img src="img/granizadof.webp" alt="Granizado de fresa" width="640" height="853" loading="lazy">
+          <div><h3>Granizado de fresa</h3><p>¡Por 1€ más te lo hacemos más grande!</p><b class="precio">2,00 €</b></div>
+        </article>
+      </div>
+      <ul class="lista">
+        <li><div><h3>Helados de bola</h3><p>Tarrina mediana 3,80 € o grande 4,50 €.</p></div><b class="precio">3,80 € / 4,50 €</b></li>
+      </ul>
+    </section>
+  </div>
+</main>
+<footer id="contacto">
+  <div class="pie">
+    <section>
+      <h2>Ven a vernos</h2>
+      <p>Av. los Antones, 58<br>04640 Pulpí, Almería</p>
+      <p>Todos los días, de 8:30 a 00:00</p>
+      <a class="boton" href="https://www.google.com/maps/search/?api=1&amp;query=Come+y+calla+Av.+los+Antones+58+Pulp%C3%AD">Cómo llegar</a>
+    </section>
+    <section>
+      <h2>Pide a domicilio</h2>
+      <p>Te lo llevamos por solo 3 €.</p>
+      <a class="boton" href="tel:+34604419117">Llamar al 604 41 91 17</a>
+      <p class="redes"><a href="https://www.instagram.com/comeycallapulpi/">Instagram</a> <a href="https://www.tiktok.com/@come.y.calla661">TikTok</a> <a href="https://www.facebook.com/profile.php?id=100023056153491">Facebook</a></p>
+    </section>
+    <section class="alergenos">
+      <h2>Alérgenos</h2>
+      <p><strong>Si tienes alguna alergia o intolerancia alimentaria, consulta al personal antes de pedir.</strong></p>
+      <ul><li><img src="img/alergenos/gluten.webp" alt="" width="44" height="44" loading="lazy">Gluten</li><li><img src="img/alergenos/crustaceos.webp" alt="" width="44" height="44" loading="lazy">Crustáceos</li><li><img src="img/alergenos/huevo.webp" alt="" width="44" height="44" loading="lazy">Huevos</li><li><img src="img/alergenos/perscado.webp" alt="" width="44" height="44" loading="lazy">Pescado</li><li><img src="img/alergenos/cacahuetes.webp" alt="" width="44" height="44" loading="lazy">Cacahuetes</li><li><img src="img/alergenos/soja.webp" alt="" width="44" height="44" loading="lazy">Soja</li><li><img src="img/alergenos/lacteo.webp" alt="" width="44" height="44" loading="lazy">Lácteos</li><li><img src="img/alergenos/frutos.webp" alt="" width="44" height="44" loading="lazy">Frutos de cáscara</li><li><img src="img/alergenos/aipio.webp" alt="" width="44" height="44" loading="lazy">Apio</li><li><img src="img/alergenos/mostaza.webp" alt="" width="44" height="44" loading="lazy">Mostaza</li><li><img src="img/alergenos/sesamo.webp" alt="" width="44" height="44" loading="lazy">Sésamo</li><li><img src="img/alergenos/sulfuros.webp" alt="" width="44" height="44" loading="lazy">Sulfitos</li><li><img src="img/alergenos/altramuz.webp" alt="" width="44" height="44" loading="lazy">Altramuces</li><li><img src="img/alergenos/moluscos.webp" alt="" width="44" height="44" loading="lazy">Moluscos</li></ul>
+      <p class="mini">Real Decreto 126/2015, de 27 de febrero.</p>
+    </section>
+  </div>
+  <p class="mini">© 2026 Carles Ramon. Todos los derechos reservados.</p>
 </footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-
+<div class="barra"><a href="tel:+34604419117">Llamar</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Come+y+calla+Av.+los+Antones+58+Pulp%C3%AD">Cómo llegar</a></div>
 </body>
 </html>
