@@ -73,3 +73,20 @@ footer{background:#141417;color:#fff;padding:48px 16px 24px}
   .barra a+a{background:#fff}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Botones destacados */
+.boton{font:400 25px/1.1 Bangers,Impact,sans-serif;letter-spacing:.04em;padding:14px 26px;border:3px solid var(--tinta);border-radius:10px;box-shadow:5px 5px 0 var(--rojo);transition:transform .12s,box-shadow .12s}
+.boton:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--rojo)}
+.boton:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--rojo)}
+.boton.claro{background:#fff;color:var(--tinta);box-shadow:5px 5px 0 var(--rojo)}
+.acciones{gap:18px}
+.cierre .boton{background:var(--rojo);color:#fff;box-shadow:5px 5px 0 var(--tinta)}
+.cabecera nav{gap:10px}
+.cabecera nav a{font:400 23px/1 Bangers,Impact,sans-serif;letter-spacing:.04em;background:#fff;border:3px solid var(--tinta);padding:10px 16px;box-shadow:3px 3px 0 var(--tinta)}
+.cabecera nav a:hover{background:var(--amarillo);color:var(--tinta)}
+.cabecera nav a[aria-current]{background:var(--rojo);color:#fff}
+.barra a{font:400 24px/1.1 Bangers,Impact,sans-serif;letter-spacing:.04em;padding:14px 8px}
+.barra a:first-child{background:var(--rojo);color:#fff}
+.barra a+a{background:var(--amarillo)}
+@media(max-width:760px){.boton{font-size:23px;padding:13px 18px}.cabecera nav a{padding:10px 13px}footer{padding-bottom:104px}}
+@media(prefers-reduced-motion:reduce){.boton{transition:none}}
