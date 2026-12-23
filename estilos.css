@@ -90,3 +90,8 @@ footer{background:#141417;color:#fff;padding:48px 16px 24px}
 .barra a+a{background:var(--amarillo)}
 @media(max-width:760px){.boton{font-size:23px;padding:13px 18px}.cabecera nav a{padding:10px 13px}footer{padding-bottom:104px}}
 @media(prefers-reduced-motion:reduce){.boton{transition:none}}
+
+/* Fondo con dibujos de comida */
+body{background:#ffe7ad url(img/dibujos.svg) 0 0/260px}
+.lista{background:#fff;padding:8px 20px;border-radius:12px}
+.plato{border-color:transparent}
