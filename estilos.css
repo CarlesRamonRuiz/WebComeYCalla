@@ -110,3 +110,45 @@ body{background:#ffe7ad url(img/dibujos.svg) 0 0/260px}
 @media(max-width:760px){.marca{width:auto;font-size:20px;padding:4px 9px 3px;letter-spacing:.02em}}
 @media(max-width:375px){.marca{font-size:15.5px}}
 @media(max-width:345px){.cabecera{gap:4px}.marca{font-size:11.5px;padding-inline:4px}}
+
+/* ===== Efectos y animaciones ===== */
+@keyframes sube{from{opacity:0;translate:0 36px}}
+@keyframes entra{from{opacity:0;translate:-46px 0}}
+@keyframes acerca{from{scale:1.18}to{scale:1.03}}
+@keyframes pan-cae{0%{translate:0 -90px}60%{translate:0 4px}80%{translate:0 -4px}100%{translate:0 0}}
+@keyframes pan-sube{0%{translate:0 60px}65%{translate:0 -3px}100%{translate:0 0}}
+@keyframes lunares{to{background-position:26px 26px}}
+@keyframes sello{0%{opacity:0;scale:2.4;rotate:-14deg}65%{opacity:1;scale:.92;rotate:3deg}100%{scale:1;rotate:0deg}}
+@keyframes latido{0%,86%,100%{scale:1}90%{scale:1.1}94%{scale:.97}}
+@keyframes timbre{0%,88%,100%{rotate:0deg}90%{rotate:-3deg}92%{rotate:3deg}94%{rotate:-3deg}96%{rotate:2deg}}
+@keyframes asoma{from{translate:0 100%}70%{translate:0 -3%}}
+/* Portada */
+.portada{overflow:hidden}
+.portada>img{animation:acerca 7s ease-out both}
+.portada h1{animation:entra .6s .1s cubic-bezier(.2,.9,.3,1.2) backwards}
+.portada>div>p{animation:entra .6s .28s ease-out backwards}
+.portada>div>.acciones{animation:sube .6s .46s cubic-bezier(.2,.9,.3,1.3) backwards}
+/* La hamburguesa de la cabecera se monta al entrar y se aplasta al tocarla */
+.marca::before{animation:pan-cae .8s .15s ease-out backwards}
+.marca::after{animation:pan-sube .6s .1s ease-out backwards}
+.marca{transition:scale .15s}.marca:active{scale:1.07 .84}
+.logo img{transition:rotate .3s,scale .3s}.logo:hover img{rotate:-8deg;scale:1.08}
+/* Lunares en movimiento */
+.datos,.estrella{animation:lunares 2.6s linear infinite}
+/* Aparecen al bajar por la página */
+.fx .aparece:not(.ver){opacity:0}
+.fx .ver{animation:sube .55s var(--d,0s) cubic-bezier(.2,.8,.3,1.1) backwards}
+.fx .estrella.ver{animation:sube .55s cubic-bezier(.2,.8,.3,1.1) backwards,lunares 2.6s linear infinite}
+.fx .estrella.ver .precio{animation:sello .55s .4s ease-out backwards}
+.estrella span{animation:latido 4s 2s infinite}
+/* Platos */
+.plato{transition:transform .22s,box-shadow .22s}
+.plato img{transition:scale .45s}
+@media(hover:hover){.plato:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:7px 7px 0 var(--rojo)}.plato:hover img{scale:1.07}}
+.plato:active{transform:scale(.98)}
+/* Cierre: la chica se asoma */
+.cierre{overflow:hidden}
+.fx .cierre>img.ver{animation:asoma .8s .1s ease-out backwards}
+/* El botón de llamar avisa de vez en cuando */
+.barra a:first-child{animation:timbre 6s 3s infinite}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fx .aparece:not(.ver){opacity:1}}

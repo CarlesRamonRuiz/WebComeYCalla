@@ -16,3 +16,17 @@ if (enlaces.length) {
   addEventListener("scroll", marcar, { passive: true });
   marcar();
 }
+
+// Efectos: cada bloque aparece cuando llega a la pantalla
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const bloques = document.querySelectorAll(".ancho h1, .ancho h2, .estrella, .plato, .lista, .cierre > *");
+  const vigia = new IntersectionObserver(vistos => {
+    vistos.filter(v => v.isIntersecting).forEach((v, i) => {
+      v.target.style.setProperty("--d", Math.min(i, 4) * 0.09 + "s");
+      v.target.classList.add("ver");
+      vigia.unobserve(v.target);
+    });
+  }, { rootMargin: "0px 0px -6% 0px" });
+  bloques.forEach(b => { b.classList.add("aparece"); vigia.observe(b); });
+  document.documentElement.classList.add("fx");
+}
