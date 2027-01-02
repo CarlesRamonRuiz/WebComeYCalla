@@ -31,6 +31,9 @@ a:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
 .platos{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:24px;margin:20px 0 48px}
 .plato{max-width:480px;display:flex;flex-direction:column;border:1px solid var(--linea);border-radius:12px;overflow:hidden;background:#fff}
 .plato img{width:100%;aspect-ratio:4/3;object-fit:cover}
+/* Recuadro para los platos que aún no tienen foto */
+.sin-foto{aspect-ratio:4/3;display:grid;place-items:center;background:var(--amarillo);color:var(--rojo);font:400 clamp(64px,9vw,96px)/1 Bangers,Impact,sans-serif;letter-spacing:.03em}
+.sin-foto.verde{background:#43186f;color:#8be04e;font-size:clamp(120px,16vw,170px)}
 .plato>div{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .precio{flex:none;color:var(--rojo);font-size:20px;font-weight:800;white-space:nowrap}
 .plato .precio{margin-top:auto}
@@ -42,6 +45,31 @@ a:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
 .estrella h3{font:400 clamp(44px,7vw,68px)/1 Bangers,Impact,sans-serif;letter-spacing:.02em}
 .estrella p{max-width:38em}
 .estrella .precio{background:var(--tinta);color:var(--amarillo);font:400 clamp(40px,5vw,60px)/1 Bangers,Impact,sans-serif;padding:24px 32px;display:grid;place-items:center;border-radius:0 8px 8px 0}
+/* Tarjeta de El Acertijo: morado y verde con interrogantes */
+.estrella.acertijo{--verde:#8be04e;--morado:#43186f;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Ctext x='13' y='19' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='17' fill='%2343186f'%3E?%3C/text%3E%3C/svg%3E") 0 0/26px 26px}
+.estrella.acertijo>div{background:var(--morado);color:#fff}
+.estrella.acertijo h3{color:var(--verde)}
+.estrella.acertijo span{background:var(--verde);color:var(--tinta)}
+.estrella.acertijo .precio{color:var(--verde)}
+/* Foto en la tarjeta de la Joker: arriba en el móvil, a la derecha en el ordenador */
+.con-foto img{width:100%;height:100%;object-fit:cover}
+.con-foto>div{align-content:center}
+.con-foto .sin-foto{background:#2c0e4b;aspect-ratio:auto}
+@media(min-width:761px){.con-foto{grid-template:1fr auto/1fr minmax(0,42%)}.con-foto>div{grid-area:1/1/3/2}.con-foto img,.con-foto .sin-foto{grid-area:1/2;position:relative;min-height:260px;border-radius:0 8px 0 0}.con-foto .precio{grid-area:2/2;border-radius:0 0 8px 0;padding:16px}}
+@media(max-width:760px){.con-foto img,.con-foto .sin-foto{aspect-ratio:4/3;border-radius:8px 8px 0 0}.con-foto .sin-foto{aspect-ratio:2/1}.estrella.con-foto>div{border-radius:0}}
+/* El Acertijo en la portada: como su tarjeta de la carta, al tamaño de las demás */
+.plato.especial{--verde:#8be04e;border:0;padding:12px;background:var(--verde) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Ctext x='13' y='19' text-anchor='middle' font-family='Arial,sans-serif' font-weight='900' font-size='17' fill='%2343186f'%3E?%3C/text%3E%3C/svg%3E") 0 0/26px 26px}
+.plato.especial>div{background:#43186f;color:#fff;border-radius:0 0 8px 8px;padding-bottom:0}
+.plato.especial>.sin-foto,.plato.especial>img{border-radius:8px 8px 0 0}
+.plato.especial>.sin-foto{background:#2c0e4b}
+.especial .lema{align-self:start;background:var(--verde);color:var(--tinta);font-weight:800;font-size:14px;padding:3px 9px;border-radius:6px}
+.especial h3{color:var(--verde);font:400 34px/1 Bangers,Impact,sans-serif;letter-spacing:.02em}
+.plato.especial .precio{background:var(--tinta);color:var(--verde);font:400 30px/1 Bangers,Impact,sans-serif;margin:auto -16px 0;padding:10px 16px;text-align:center;border-radius:0 0 8px 8px}
+@media(max-width:760px){.plato.especial{padding:9px}.platos .plato.especial>div{padding-bottom:0}.plato.especial>div{border-radius:0 8px 8px 0}.plato.especial>.sin-foto,.plato.especial>img{border-radius:8px 0 0 8px}.especial h3{font-size:29px}.especial .lema{font-size:13px}.plato.especial .precio{margin:auto -14px 0;border-radius:0 0 8px 0;font-size:26px}}
+/* Cuadraditos de las salsas dentro de la tarjeta de la Joker */
+.salsas{list-style:none;margin:2px 5px 5px 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,112px));gap:14px}
+.salsas li{aspect-ratio:1;display:grid;place-items:center;padding:6px;background:#fff;border:3px solid var(--tinta);border-radius:10px;box-shadow:4px 4px 0 var(--rojo);font-weight:800;line-height:1.15;text-align:center;overflow-wrap:anywhere}
+@media(max-width:760px){.salsas{gap:9px}.salsas li{padding:0;border-width:2px;font-size:clamp(13px,3.7vw,17px)}}
 .nota{margin-top:8px;font-size:18px;font-weight:800;color:var(--azul)}
 .platos+.lista{margin-top:-24px}
 .categorias{position:sticky;top:var(--cab);z-index:9;display:flex;gap:4px;overflow-x:auto;background:var(--azul);padding:8px max(16px,calc((100% - 1168px)/2));scrollbar-width:none}
@@ -64,6 +92,7 @@ footer{background:#141417;color:#fff;padding:48px 16px 24px}
   .cabecera{gap:8px}.cabecera nav a{padding:10px 9px}
   .portada{grid-template-columns:1fr}.portada>img{order:-1;height:auto;aspect-ratio:5/4}.portada>div{padding:28px 16px 32px}
   .carta .plato,.platos .plato{flex-direction:row}.platos{gap:12px}.platos .plato img{width:38%;aspect-ratio:auto;min-height:130px}
+  .platos .plato>.sin-foto{flex:none;width:38%;height:auto;aspect-ratio:auto;font-size:44px}.platos .plato>.sin-foto.verde{font-size:100px}
   .platos .plato>div{padding:12px 14px}.platos p,.lista p{font-size:15.5px}
   .estrella{grid-template-columns:1fr;padding:12px}.estrella>div{padding:18px 16px;border-radius:8px 8px 0 0}.estrella .precio{padding:12px;border-radius:0 0 8px 8px}
   .pie{grid-template-columns:1fr}
@@ -134,13 +163,14 @@ body{background:#ffe7ad url(img/dibujos.svg) 0 0/260px}
 .marca{transition:scale .15s}.marca:active{scale:1.07 .84}
 .logo img{transition:rotate .3s,scale .3s}.logo:hover img{rotate:-8deg;scale:1.08}
 /* Lunares en movimiento */
-.datos,.estrella{animation:lunares 2.6s linear infinite}
+.datos,.estrella,.plato.especial{animation:lunares 2.6s linear infinite}
 /* Aparecen al bajar por la página */
 .fx .aparece:not(.ver){opacity:0}
 .fx .ver{animation:sube .55s var(--d,0s) cubic-bezier(.2,.8,.3,1.1) backwards}
 .fx .estrella.ver{animation:sube .55s cubic-bezier(.2,.8,.3,1.1) backwards,lunares 2.6s linear infinite}
-.fx .estrella.ver .precio{animation:sello .55s .4s ease-out backwards}
-.estrella span{animation:latido 4s 2s infinite}
+.fx .plato.especial.ver{animation:sube .55s var(--d,0s) cubic-bezier(.2,.8,.3,1.1) backwards,lunares 2.6s linear infinite}
+.fx .especial.ver .precio,.fx .estrella.ver .precio{animation:sello .55s .4s ease-out backwards}
+.estrella span,.especial .lema{animation:latido 4s 2s infinite}
 /* Platos */
 .plato{transition:transform .22s,box-shadow .22s}
 .plato img{transition:scale .45s}
